@@ -1,6 +1,6 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 
-const BASE = 'https://c1nic.github.io/portfolio';
+const BASE = 'https://cynic.studio';
 const files = ['index.html','about.html','work.html','experience.html','contact.html',
   'work/setly.html','work/lms.html','work/railway.html','work/cynical.html'];
 for (const f of files) {
