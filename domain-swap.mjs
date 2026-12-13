@@ -4,8 +4,8 @@ import { readFileSync, writeFileSync } from 'node:fs';
 // Current base is the GitHub Pages URL. Pass the new base, e.g.
 //   node domain-swap.mjs https://yourdomain.com
 // It rewrites every absolute URL and writes a CNAME file for Pages.
-const NEW_BASE = (process.argv[2] || 'https://c1nic.github.io/portfolio').replace(/\/$/, '');
-const OLD_BASE = 'https://c1nic.github.io/portfolio';
+const NEW_BASE = (process.argv[2] || 'https://c1nic.wwxx.uk').replace(/\/$/, '');
+const OLD_BASE = 'https://c1nic.wwxx.uk';
 if (NEW_BASE === OLD_BASE) { console.log('already at', NEW_BASE); process.exit(0); }
 
 const files = ['index.html','about.html','work.html','experience.html','contact.html','404.html',

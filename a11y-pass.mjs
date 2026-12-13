@@ -1,5 +1,5 @@
 import { readFileSync, writeFileSync } from 'node:fs';
-const BASE = 'https://c1nic.github.io/portfolio';
+const BASE = 'https://c1nic.wwxx.uk';
 const pages = ['index.html','about.html','work.html','experience.html','contact.html','404.html',
   'work/setly.html','work/lms.html','work/railway.html','work/cynical.html'];
 
