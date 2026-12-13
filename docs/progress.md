@@ -6,3 +6,4 @@
 - 2026-12-13 Continued portfolio: added OG/Twitter/theme-color meta to 9 pages, hero preload on home, sitemap.xml + robots.txt; verified served 200s + link check.
 - 2026-12-13 Continued portfolio: created github.com/c1nic/portfolio, absolutized OG/canonical/sitemap to https://c1nic.github.io/portfolio, enabled GitHub Pages from master (pending first deploy check).
 - 2026-12-13 Continued portfolio: added skip-link + #main to all 10 pages, JSON-LD Person/WebSite on home, reverted <img src> to relative (og: stays absolute); verified links/JSON/a11y locally.
+- 2026-12-13 Continued portfolio: converted 23 images to WebP (3.0MB -> 0.95MB, -69%), rewrote <img src>/preload to .webp keeping og:image PNG; verified links + 1440/390 screenshots.
