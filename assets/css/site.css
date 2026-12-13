@@ -266,7 +266,24 @@ a {
 }
 
 .nav__cv:hover,
-.nav__cv:focus-visible {
+.nav__cv.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 100;
+  padding: 12px 20px;
+  background: var(--ink);
+  color: var(--bone);
+  font-family: var(--sans);
+  font-size: 14px;
+  text-decoration: none;
+}
+.skip-link:focus-visible {
+  left: 16px;
+  top: 16px;
+}
+
+:focus-visible {
   background: var(--ink);
   color: var(--bone) !important;
 }
