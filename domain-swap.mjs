@@ -1,8 +1,10 @@
 import { readFileSync, writeFileSync } from 'node:fs';
 
 // Usage: node domain-swap.mjs [https://your-domain]
-// Default prepares cynic.studio (apex). Pass e.g. https://www.example.com to change.
-const NEW_BASE = (process.argv[2] || 'https://cynic.studio').replace(/\/$/, '');
+// Current base is the GitHub Pages URL. Pass the new base, e.g.
+//   node domain-swap.mjs https://yourdomain.com
+// It rewrites every absolute URL and writes a CNAME file for Pages.
+const NEW_BASE = (process.argv[2] || 'https://c1nic.github.io/portfolio').replace(/\/$/, '');
 const OLD_BASE = 'https://c1nic.github.io/portfolio';
 if (NEW_BASE === OLD_BASE) { console.log('already at', NEW_BASE); process.exit(0); }
 
