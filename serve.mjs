@@ -43,8 +43,10 @@ const server = createServer(async (req, res) => {
     });
     res.end(body);
   } catch {
+    let body = '<h1>404</h1><p><a href="/">Back home</a></p>';
+    try { body = await readFile(join(ROOT, '404.html')); } catch {}
     res.writeHead(404, { 'Content-Type': 'text/html; charset=utf-8' });
-    res.end('<h1>404</h1><p><a href="/">Back home</a></p>');
+    res.end(body);
   }
 });
 
