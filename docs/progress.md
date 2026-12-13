@@ -8,3 +8,4 @@
 - 2026-12-13 Continued portfolio: added skip-link + #main to all 10 pages, JSON-LD Person/WebSite on home, reverted <img src> to relative (og: stays absolute); verified links/JSON/a11y locally.
 - 2026-12-13 Continued portfolio: converted 23 images to WebP (3.0MB -> 0.95MB, -69%), rewrote <img src>/preload to .webp keeping og:image PNG; verified links + 1440/390 screenshots.
 - 2026-12-13 Continued portfolio: swapped all 51 absolute URLs (og/canonical/sitemap/robots/JSON-LD) from c1nic.github.io/portfolio to cynic.studio via domain-swap.mjs, added CNAME=cynic.studio; Pages custom-domain NOT yet set (awaiting DNS) so github.io URL still serves.
+- 2026-12-13 Reverted CNAME claim: Pages redirecting github.io into still-Wix cynic.studio; removed CNAME file (custom-domain claim returns only after DNS flips to GitHub IPs).
