@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Setly — Film Production Management — Cynic</title>
-  <meta name="description" content="Setly is a film production management platform designed to bring structure to the moving parts of a production.">
+  <meta name="description" content="Setly is a mobile-first, offline-first film production management platform for Nigerian film crews — scenes, budgets, crew, call sheets, reports and QR day passes.">
   <meta property="og:title" content="Setly — Film Production Management — Cynic">
-  <meta property="og:description" content="Setly is a film production management platform designed to bring structure to the moving parts of a production.">
+  <meta property="og:description" content="Setly is a mobile-first, offline-first film production management platform for Nigerian film crews — scenes, budgets, crew, call sheets, reports and QR day passes.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://c1nic.wwxx.uk/work/setly.html">
   <link rel="canonical" href="https://c1nic.wwxx.uk/work/setly.html">
@@ -14,7 +14,7 @@
   <meta property="og:image:alt" content="Setly — film production management platform">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Setly — Film Production Management — Cynic">
-  <meta name="twitter:description" content="Setly is a film production management platform designed to bring structure to the moving parts of a production.">
+  <meta name="twitter:description" content="Setly is a mobile-first, offline-first film production management platform for Nigerian film crews — scenes, budgets, crew, call sheets, reports and QR day passes.">
   <meta name="twitter:image" content="https://c1nic.wwxx.uk/assets/img/setly/06-project-overview.png">
   <meta name="theme-color" content="#F4F1EA">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -47,13 +47,13 @@
       <a class="link-arrow" href="../work.html" style="margin-bottom: var(--s4); display:inline-flex;">← All work</a>
       <div class="case-hero__meta">
         <span>Independent Product Development</span>
-        <span>Product Design</span>
+        <span>Product Design &amp; Build</span>
         <span>2025 — Present</span>
       </div>
       <div class="grid">
         <h1 class="display display--xl case-hero__title" data-reveal>Setly</h1>
         <div class="case-hero__summary" data-reveal>
-          <p>Bringing structure to film production. A platform that brings crew, schedules, documents and budgets into one place.</p>
+          <p>Production management for the people on set. A mobile-first, offline-first platform that keeps scenes, budgets, crew, call sheets and reports in one place — live in beta.</p>
         </div>
       </div>
 
@@ -67,8 +67,8 @@
         <div class="case-section__label"><p class="eyebrow">01 — Overview</p></div>
         <div class="case-section__body" data-reveal>
           <h3>What Setly is</h3>
-          <p>Setly is a film production management platform designed to help organise and coordinate the complexities of film production. It explores how fragmented production processes — crew lists, schedules, documents, budgets, communication — can be brought together through a structured digital experience.</p>
-          <p>It is an independent product initiative: I identified the problem, shaped the product direction and designed the experience.</p>
+          <p>Setly is a mobile-first production management platform built for Lagos and Nollywood-adjacent productions — from skit and music-video creators up to funded feature shoots. It brings fragmented production processes — scene tracking, departmental budgets, crew, call sheets, end-of-day reports and set access — into one connected operational system.</p>
+          <p>It is an independent product initiative, now in deployed beta: I identified the problem, shaped the product direction, designed the experience and built the working app — Next.js, React, Supabase and an offline-first local data layer.</p>
         </div>
       </div>
     </section>
@@ -79,7 +79,8 @@
         <div class="case-section__body" data-reveal>
           <h3>Production is a coordination problem</h3>
           <p>Film production involves many people, moving parts and competing priorities. Information lives in different places — spreadsheets, group chats, paper call sheets, memory. The result is duplicated effort, missed details and a lot of time spent asking who has what.</p>
-          <p>The opportunity was to design a single place where a production team can see what is happening, who is responsible and what comes next.</p>
+          <p>On Nigerian sets the default is WhatsApp: call sheets arrive as images, budgets live in spreadsheets and decisions disappear into group chats. Crews need something that works on a phone, on slow or no data, without asking anyone to install or learn a new tool.</p>
+<p>The opportunity was to design a single place where a production team can see what is happening, who is responsible and what comes next — and to hand outputs to whatever channel the crew already uses.</p>
         </div>
       </div>
     </section>
@@ -93,7 +94,9 @@
             <li>Identified the workflow problems through my own experience of production coordination.</li>
             <li>Structured the product around operational needs rather than feature lists.</li>
             <li>Designed the information architecture, workflows and interface.</li>
-            <li>Developed the product concept independently, from idea to functional experience.</li>
+<li>Built the deployed beta end to end — app, offline sync, Supabase schema and row-level security.</li>
+<li>Set the quality bar: CI gates for build, cross-tenant isolation and secret scanning on every change.</li>
+            <li>Delivered the product independently, from idea to a deployed beta.</li>
           </ul>
         </div>
       </div>
@@ -104,7 +107,7 @@
         <div class="case-section__label"><p class="eyebrow">04 — Approach</p></div>
         <div class="case-section__body" data-reveal>
           <h3>Organised around the production, not the tool</h3>
-          <p>Most production tools are organised around a feature — a call sheet, a budget, a crew list. Setly is organised around the production itself. Each project becomes a container for everything that belongs to it: overview, timeline, mood, documents, team, communication and budget.</p>
+          <p>Most production tools are organised around a feature — a call sheet, a budget, a crew list. Setly is organised around the production itself. Each project becomes a container for everything that belongs to it: overview, timeline, mood, documents, team, communication and budget. On set, a live scene tracker and end-of-day report replace what would otherwise be another spreadsheet.</p>
           <p class="pullquote">The structure should follow how a production <em>actually</em> moves.</p>
           <p>That decision shaped the navigation, the hierarchy of information and the way each screen connects to the next.</p>
         </div>
@@ -117,10 +120,12 @@
         <div class="case-section__body" data-reveal>
           <h3>Designing for the people on set</h3>
           <ul>
-            <li><strong>Project-first navigation.</strong> Every screen sits inside a project, so context is never lost.</li>
-            <li><strong>Role-aware views.</strong> Crew, producers and department heads see what matters to them.</li>
-            <li><strong>Offline awareness.</strong> Production happens in places with poor connectivity, so the experience accounts for it.</li>
-            <li><strong>Reporting built in.</strong> Daily reports and progress tracking are part of the workflow, not an afterthought.</li>
+            <li><strong>Project-first navigation.</strong> Every screen sits inside a project, so context is never lost. On-set mode is a contextual overlay, not another destination.</li>
+            <li><strong>Access for a real set.</strong> Owners, collaborators via email-bound invite links, and guests via a QR day pass — temporary crew check in without an account.</li>
+            <li><strong>Offline-first.</strong> All data lives on the device and syncs as snapshots when a connection is available, so poor reception never blocks the work.</li>
+<li><strong>Share where the crew already are.</strong> Call sheets, reports and day passes go straight to the device share sheet — no dependency on one messaging app.</li>
+<li><strong>Security as the boundary.</strong> Row-level security in Postgres scopes every record to its production, and budgets live in an isolated table.</li>
+            <li><strong>Scenes, budgets and reports tied to the shoot day.</strong> A live scene tracker, departmental budgets and end-of-day reports are part of the workflow, not an afterthought.</li>
           </ul>
         </div>
       </div>
@@ -131,44 +136,52 @@
         <div class="case-section__label"><p class="eyebrow">06 — Design Exploration</p></div>
         <div class="case-section__body" data-reveal>
           <h3>Selected screens</h3>
-          <p>A selection of the product experience, from project overview through to reporting.</p>
+          <p>A selection of the product experience, from project overview through the shoot day to the end-of-day report.</p>
           <div class="screen-grid">
-            <figure>
-              <img src="../assets/img/setly/04-home.webp" alt="Setly home screen" loading="lazy">
-              <figcaption>Home — the production at a glance</figcaption>
-            </figure>
-            <figure>
-              <img src="../assets/img/setly/05-projects.webp" alt="Setly projects list" loading="lazy">
-              <figcaption>Projects — all active productions</figcaption>
-            </figure>
-            <figure>
-              <img src="../assets/img/setly/07-project-timeline.webp" alt="Setly project timeline" loading="lazy">
-              <figcaption>Timeline — schedule and milestones</figcaption>
-            </figure>
-            <figure>
-              <img src="../assets/img/setly/10-project-team.webp" alt="Setly project team" loading="lazy">
-              <figcaption>Team — crew and roles</figcaption>
-            </figure>
-            <figure>
-              <img src="../assets/img/setly/12-project-budget.webp" alt="Setly project budget" loading="lazy">
-              <figcaption>Budget — tracking against plan</figcaption>
-            </figure>
-            <figure>
-              <img src="../assets/img/setly/16-report.webp" alt="Setly end-of-day report" loading="lazy">
-              <figcaption>Reporting — end-of-day progress</figcaption>
-            </figure>
-          </div>
-        </div>
-      </div>
-    </section>
+ <figure>
+ <img src="../assets/img/setly/04-home.webp" alt="Setly home screen" loading="lazy">
+ <figcaption>Home — the production at a glance</figcaption>
+ </figure>
+ <figure>
+ <img src="../assets/img/setly/05-projects.webp" alt="Setly projects list" loading="lazy">
+ <figcaption>Projects — all active productions</figcaption>
+ </figure>
+ <figure>
+ <img src="../assets/img/setly/12-project-budget.webp" alt="Setly project budget" loading="lazy">
+ <figcaption>Budget — departmental tracking against plan</figcaption>
+ </figure>
+ <figure>
+ <img src="../assets/img/setly/14-crew.webp" alt="Setly crew rolodex" loading="lazy">
+ <figcaption>Crew — roles and contact rolodex</figcaption>
+ </figure>
+ <figure>
+ <img src="../assets/img/setly/15-set.webp" alt="Setly live scene tracker" loading="lazy">
+ <figcaption>Set — live scene tracker for the shoot day</figcaption>
+ </figure>
+ <figure>
+ <img src="../assets/img/setly/16-report.webp" alt="Setly end-of-day report" loading="lazy">
+ <figcaption>Report — end-of-day progress, shareable</figcaption>
+ </figure>
+ <figure>
+ <img src="../assets/img/setly/17-share.webp" alt="Setly shareable call sheet" loading="lazy">
+ <figcaption>Share — call sheets handed to the crew's own channels</figcaption>
+ </figure>
+ <figure>
+ <img src="../assets/img/setly/18-join.webp" alt="Setly QR day-pass join screen" loading="lazy">
+ <figcaption>Join — QR day pass for temporary crew</figcaption>
+ </figure>
+ </div>
+ </div>
+ </div>
+ </section>
 
-    <section class="case-section wrap">
+<section class="case-section wrap">
       <div class="grid">
         <div class="case-section__label"><p class="eyebrow">07 — Reflection</p></div>
         <div class="case-section__body" data-reveal>
           <h3>What I took from it</h3>
-          <p>Setly taught me that the hardest part of product work is not the interface — it is understanding the process well enough to know what to leave out. Every screen had to earn its place by making a real production task easier.</p>
-          <p>It also reinforced something I carry into every role: good systems make complicated things easier, and the people using them should never have to think about the system itself.</p>
+          <p>Setly taught me that the hardest part of product work is not the interface — it is understanding the process well enough to know what to leave out. Every screen had to earn its place by making a real production task easier, and every decision had to survive a set: a phone in one hand, unreliable data, a crew that never asked for a new tool.</p>
+          <p>Building it also showed me where design and engineering meet — offline sync, row-level security and access for day-pass crew are product decisions as much as technical ones. Good systems make complicated things easier, and the people using them should never have to think about the system itself.</p>
         </div>
       </div>
     </section>
@@ -178,7 +191,8 @@
         <div class="case-section__label"><p class="eyebrow">08 — Next</p></div>
         <div class="case-section__body" data-reveal>
           <h3>Where it goes from here</h3>
-          <p>Setly continues to develop as an independent project. <span>setly.pages.dev</span></p>
+          <p>Setly is in deployed beta as an independent project. <span>setly-two.vercel.app</span></p>
+<p>Next on the list: notifications — the piece that turns Setly from a record of the production into a live operating system for it.</p>
           <p style="margin-top: var(--s3);"><a class="link-arrow" href="../work.html">Back to all work <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2 10L10 2M10 2H4M10 2V8" stroke="currentColor" stroke-width="1.2"/></svg></a></p>
         </div>
       </div>
