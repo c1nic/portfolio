@@ -265,8 +265,7 @@ a {
   display: none;
 }
 
-.nav__cv:hover,
-.nav__cv.skip-link {
+.skip-link {
   position: absolute;
   left: -9999px;
   top: 0;
@@ -278,6 +277,7 @@ a {
   font-size: 14px;
   text-decoration: none;
 }
+.skip-link:focus,
 .skip-link:focus-visible {
   left: 16px;
   top: 16px;
