@@ -15,3 +15,4 @@
 - 2026-12-28 Refreshed Setly case study for deployed beta: offline-first, QR day passes, share-sheet outputs, RLS security, new screen grid (crew/set/share/join), live Vercel URL; updated home + work cards (364c47d).
 - 2026-12-28 Setly page: framed iPhone/MacBook screenshots (transparent alpha PNGs), eyebrow kickers replaced with serif section headings (3385a35)
 - 2026-12-28 Setly page: refreshed 16 alpha frames from latest Setly screenshot exports (iPhone 934x1774, MacBook 1976x1318) (1cefa3a)
+- 2026-12-28 Setly page: all 40 frames (20 iPhone + 20 MacBook) from the source screenshot folders added to the screen grid (357a634)
