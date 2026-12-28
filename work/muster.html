@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Muster — ITF Training Management — Cynic</title>
+<meta name="description" content="Muster is a compliance-first training operations platform for organisations managing employee training under ITF processes — plans, sessions, evidence, approvals, Form 4A and claims.">
+<meta property="og:title" content="Muster — ITF Training Management — Cynic">
+<meta property="og:description" content="Muster is a compliance-first training operations platform for organisations managing employee training under ITF processes — plans, sessions, evidence, approvals, Form 4A and claims.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://c1nic.wwxx.uk/work/muster.html">
+<link rel="canonical" href="https://c1nic.wwxx.uk/work/muster.html">
+<meta property="og:image" content="https://c1nic.wwxx.uk/assets/img/setly/06-project-overview.png">
+<meta property="og:image:alt" content="Muster — ITF training management platform">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Muster — ITF Training Management — Cynic">
+<meta name="twitter:description" content="Muster is a compliance-first training operations platform for organisations managing employee training under ITF processes — plans, sessions, evidence, approvals, Form 4A and claims.">
+<meta name="twitter:image" content="https://c1nic.wwxx.uk/assets/img/setly/06-project-overview.png">
+<meta name="theme-color" content="#F4F1EA">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@300;400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/css/site.css">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header">
+<div class="wrap site-header__inner">
+<a class="brand" href="../index.html">Cynic<span>.</span></a>
+<button class="nav-toggle" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation">
+<span></span><span></span><span></span>
+</button>
+<nav class="nav" id="primary-nav" aria-label="Primary">
+<a href="../index.html">Home</a>
+<a href="../about.html">About</a>
+<a href="../work.html">Work</a>
+<a href="../experience.html">Experience</a>
+<a href="../contact.html">Contact</a>
+<a class="nav__cv" href="../assets/cv/Cynic-CV.pdf" download>Download CV</a>
+</nav>
+</div>
+</header>
+
+<main id="main">
+<section class="case-hero wrap">
+<a class="link-arrow" href="../work.html" style="margin-bottom: var(--s4); display:inline-flex;">← All work</a>
+<div class="case-hero__meta">
+<span>Muster</span>
+<span>Training &amp; Compliance Platform</span>
+<span>Product Design &amp; Build</span>
+<span>2026 — Present</span>
+</div>
+<div class="grid">
+<h1 class="display display--xl case-hero__title" data-reveal>Muster</h1>
+<div class="case-hero__summary" data-reveal>
+<p>A compliance-first training operations platform for organisations that must plan, run, document and claim reimbursement for employee training under Industrial Training Fund processes.</p>
+</div>
+</div>
+
+<div class="case-cover case-cover__placeholder" data-reveal>
+<span>Muster</span>
+<small>Screens coming shortly.</small>
+</div>
+</section>
+
+<section class="case-section wrap">
+<div class="grid">
+<div class="case-section__body" data-reveal>
+<h2 class="case-heading">What Muster is</h2>
+<p>Muster is a training operations and compliance system for organisations that plan, execute, document, monitor and claim reimbursement for employee training under ITF processes. It is built around the things that make a claim survive — the annual plan, the session record, the attendance, the evidence, the approval chain and the Form 4A — rather than around course authoring.</p>
+<p>Fourteen modules sit on one spine: annual training planning, training requests and needs analysis, programmes, sessions, attendance, evidence, assessments and certification, approvals and Form 4A, claims and reimbursement, reporting, notifications and tasks, organisation administration, the audit log and shared platform services.</p>
+</div>
+</div>
+</section>
+
+<section class="case-section wrap">
+<div class="grid">
+<div class="case-section__body" data-reveal>
+<h2 class="case-heading">Why ITF training breaks down</h2>
+<p>In most organisations the work is spread across spreadsheets, email, paper registers, cloud folders and disconnected HR or finance records. The plan lives in one file, the attendance sheet in another, invoices in a third, and the claim package gets assembled by hand when the deadline is close.</p>
+<p>The cost shows up as delays, missing evidence, weak auditability and reimbursement risk — and, on the other side, no reliable view of what training actually happened or what it cost. The opportunity was a single operating system where planning, evidence, approvals and claim readiness are connected, and every record traces back to its source.</p>
+</div>
+</div>
+</section>
+
+<section class="case-section wrap">
+<div class="grid">
+<div class="case-section__body" data-reveal>
+<h2 class="case-heading">Designed and built end to end</h2>
+<ul>
+<li>Wrote the product requirements and the UX blueprint — principles, primary workspaces, object layouts, empty and error states.</li>
+<li>Specified the system down to the database: entity model, permission matrix, state machines, API contracts, event catalog and automation rules.</li>
+<li>Worked through fourteen module specifications before writing application code, so each screen had a defined state, permission and acceptance criterion.</li>
+<li>Built the interface in Next.js, React, TypeScript and Tailwind, with the design system's foundations, components and accessibility rules in place.</li>
+<li>Built the backend on Supabase — Postgres with row-level security, authentication, action-based permissions, an append-only audit log and pgTAP tests for the database boundary.</li>
+<li>The product is in development; it is being built to the specification rather than retrofitted to it.</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section class="case-section wrap">
+<div class="grid">
+<div class="case-section__body" data-reveal>
+<h2 class="case-heading">Compliance-first, not course-authoring-first</h2>
+<p>An LMS starts with content and hopes the records follow. Muster starts with the record. Every module exists to make a compliance outcome easier: a plan that is complete before the year starts, a session whose attendance and evidence are captured while it happens, an approval chain that routes to the right role, a claim that is assembled from validated data instead of from memory.</p>
+<p class="pullquote">The centre of gravity is not the course. It is the <em>evidence</em> that training happened.</p>
+<p>That decision shaped what was in scope for the first version and what was left out — no native apps, no content authoring, no deep HRIS or payroll integrations.</p>
+</div>
+</div>
+</section>
+
+<section class="case-section wrap">
+<div class="grid">
+<div class="case-section__body" data-reveal>
+<h2 class="case-heading">Designing for the people who run training</h2>
+<p>The experience is an operational workspace, not a marketing site or a generic LMS. People use it to scan status, resolve blockers, approve work, upload evidence, validate financials and trace history — repeatedly.</p>
+<ul>
+<li><strong>Next step on every object.</strong> Each plan, programme, session, approval and claim shows the next required action, so nobody has to read the manual to know what to do.</li>
+<li><strong>Blockers surfaced early.</strong> Missing evidence, overdue approvals and claim blockers are visible before they become a rejected claim.</li>
+<li><strong>Metrics you can trace.</strong> Dashboard numbers are computed from the source records, not stored as totals — every figure leads back to the record behind it.</li>
+<li><strong>One layout for every record.</strong> Header, overview, work area, validation, related records and timeline, the same on every object, so learning one screen teaches all of them.</li>
+<li><strong>Roles decide the view.</strong> Owners, compliance administrators, finance, trainers, managers and employees each get the dashboards and actions that match their part of the process.</li>
+<li><strong>Security as the boundary.</strong> Row-level security scopes every record to its organisation, action-based permissions gate what each role can do, and the audit log is append-only.</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section class="case-section wrap">
+<div class="grid">
+<div class="case-section__body" data-reveal>
+<h2 class="case-heading">What I took from it</h2>
+<p>Muster showed me that compliance work is a design problem before it is a software problem. The people who struggle with it are not short of diligence — they are short of a system that tells them what is missing and what comes next.</p>
+<p>It also pushed me further into the technical side of product work: row-level security, status-guard triggers and audit chains are not implementation details when the product's promise is that a claim can be trusted.</p>
+<p style="margin-top: var(--s3);"><a class="link-arrow" href="../work.html">Back to all work <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2 10L10 2M10 2H4M10 2V8" stroke="currentColor" stroke-width="1.2"/></svg></a></p>
+</div>
+</div>
+</section>
+</main>
+
+<footer class="site-footer">
+<div class="wrap site-footer__inner">
+<p style="margin:0;">© <span id="year">2026</span> Cynic. All rights reserved.</p>
+<div class="site-footer__links">
+<a href="mailto:hello@cynical.studio">Email</a>
+<a href="https://linkedin.com/in/cynical" target="_blank" rel="noopener">LinkedIn</a>
+<a href="../assets/cv/Cynic-CV.pdf" download>CV</a>
+</div>
+</div>
+</footer>
+
+<script src="../assets/js/site.js"></script>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
