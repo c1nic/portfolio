@@ -13,3 +13,4 @@
 - 2026-12-13 Continued portfolio: pointed all absolute URLs at free subdomain c1nic.wwxx.uk (CNAME -> c1nic.github.io), added CNAME file; claiming domain in GitHub Pages.
 - 2026-12-13 Continued portfolio: added Claude (certified) + ChatGPT to Tools list on About; verified at 1440 (local serve on 3001 - port 3000 held by another Next.js app).
 - 2026-12-28 Refreshed Setly case study for deployed beta: offline-first, QR day passes, share-sheet outputs, RLS security, new screen grid (crew/set/share/join), live Vercel URL; updated home + work cards (364c47d).
+- 2026-12-28 Setly page: framed iPhone/MacBook screenshots (transparent alpha PNGs), eyebrow kickers replaced with serif section headings (3385a35)
