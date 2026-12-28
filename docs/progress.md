@@ -16,3 +16,4 @@
 - 2026-12-28 Setly page: framed iPhone/MacBook screenshots (transparent alpha PNGs), eyebrow kickers replaced with serif section headings (3385a35)
 - 2026-12-28 Setly page: refreshed 16 alpha frames from latest Setly screenshot exports (iPhone 934x1774, MacBook 1976x1318) (1cefa3a)
 - 2026-12-28 Setly page: all 40 frames (20 iPhone + 20 MacBook) from the source screenshot folders added to the screen grid (357a634)
+- 2026-12-28 Setly page: screen grid trimmed to 12 iPhone + 12 MacBook frames (624d017)
