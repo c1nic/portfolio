@@ -57,16 +57,16 @@
         </div>
       </div>
 
-      <div class="case-cover" data-reveal>
-        <img src="../assets/img/setly/06-project-overview.webp" alt="Setly project overview screen" width="1440" height="900" style="max-height: 720px; object-fit: cover; object-position: top left;">
+      <div class="case-cover case-cover--frame" data-reveal>
+        <img src="../assets/img/setly/framed/setly-macbook-08-project-overview-alpha.png" alt="Setly project overview on a MacBook" width="2000" height="1307" style="height: auto; object-fit: contain;">
       </div>
     </section>
 
     <section class="case-section wrap">
       <div class="grid">
-        <div class="case-section__label"><p class="eyebrow">01 — Overview</p></div>
+        
         <div class="case-section__body" data-reveal>
-          <h3>What Setly is</h3>
+<h2 class="case-heading">What Setly is</h2>
           <p>Setly is a mobile-first production management platform built for Lagos and Nollywood-adjacent productions — from skit and music-video creators up to funded feature shoots. It brings fragmented production processes — scene tracking, departmental budgets, crew, call sheets, end-of-day reports and set access — into one connected operational system.</p>
           <p>It is an independent product initiative, now in deployed beta: I identified the problem, shaped the product direction, designed the experience and built the working app — Next.js, React, Supabase and an offline-first local data layer.</p>
         </div>
@@ -75,9 +75,9 @@
 
     <section class="case-section wrap">
       <div class="grid">
-        <div class="case-section__label"><p class="eyebrow">02 — The Problem</p></div>
+        
         <div class="case-section__body" data-reveal>
-          <h3>Production is a coordination problem</h3>
+<h2 class="case-heading">Production is a coordination problem</h2>
           <p>Film production involves many people, moving parts and competing priorities. Information lives in different places — spreadsheets, group chats, paper call sheets, memory. The result is duplicated effort, missed details and a lot of time spent asking who has what.</p>
           <p>On Nigerian sets the default is WhatsApp: call sheets arrive as images, budgets live in spreadsheets and decisions disappear into group chats. Crews need something that works on a phone, on slow or no data, without asking anyone to install or learn a new tool.</p>
 <p>The opportunity was to design a single place where a production team can see what is happening, who is responsible and what comes next — and to hand outputs to whatever channel the crew already uses.</p>
@@ -87,9 +87,9 @@
 
     <section class="case-section wrap">
       <div class="grid">
-        <div class="case-section__label"><p class="eyebrow">03 — My Role</p></div>
+        
         <div class="case-section__body" data-reveal>
-          <h3>Independent product development</h3>
+<h2 class="case-heading">Independent product development</h2>
           <ul>
             <li>Identified the workflow problems through my own experience of production coordination.</li>
             <li>Structured the product around operational needs rather than feature lists.</li>
@@ -104,9 +104,9 @@
 
     <section class="case-section wrap">
       <div class="grid">
-        <div class="case-section__label"><p class="eyebrow">04 — Approach</p></div>
+        
         <div class="case-section__body" data-reveal>
-          <h3>Organised around the production, not the tool</h3>
+<h2 class="case-heading">Organised around the production, not the tool</h2>
           <p>Most production tools are organised around a feature — a call sheet, a budget, a crew list. Setly is organised around the production itself. Each project becomes a container for everything that belongs to it: overview, timeline, mood, documents, team, communication and budget. On set, a live scene tracker and end-of-day report replace what would otherwise be another spreadsheet.</p>
           <p class="pullquote">The structure should follow how a production <em>actually</em> moves.</p>
           <p>That decision shaped the navigation, the hierarchy of information and the way each screen connects to the next.</p>
@@ -116,9 +116,9 @@
 
     <section class="case-section wrap">
       <div class="grid">
-        <div class="case-section__label"><p class="eyebrow">05 — Workflow Decisions</p></div>
+        
         <div class="case-section__body" data-reveal>
-          <h3>Designing for the people on set</h3>
+<h2 class="case-heading">Designing for the people on set</h2>
           <ul>
             <li><strong>Project-first navigation.</strong> Every screen sits inside a project, so context is never lost. On-set mode is a contextual overlay, not another destination.</li>
             <li><strong>Access for a real set.</strong> Owners, collaborators via email-bound invite links, and guests via a QR day pass — temporary crew check in without an account.</li>
@@ -133,53 +133,59 @@
 
     <section class="case-section wrap">
       <div class="grid">
-        <div class="case-section__label"><p class="eyebrow">06 — Design Exploration</p></div>
+        
         <div class="case-section__body" data-reveal>
-          <h3>Selected screens</h3>
-          <p>A selection of the product experience, from project overview through the shoot day to the end-of-day report.</p>
-          <div class="screen-grid">
- <figure>
- <img src="../assets/img/setly/04-home.webp" alt="Setly home screen" loading="lazy">
- <figcaption>Home — the production at a glance</figcaption>
+<h2 class="case-heading">Screens</h2>
+          <p>A selection of the product experience, from project overview through the shoot day to the end-of-day report, framed on the devices it was built for.</p>
+          <div class="screen-grid screen-grid--frames">
+ <figure class="frame-device frame-device--mac" style="background:transparent;">
+ <img src="../assets/img/setly/framed/setly-macbook-06-home-alpha.png" alt="Setly on MacBook — home dashboard" loading="lazy" width="2000" height="1307">
  </figure>
- <figure>
- <img src="../assets/img/setly/05-projects.webp" alt="Setly projects list" loading="lazy">
- <figcaption>Projects — all active productions</figcaption>
+ <figure class="frame-device frame-device--mac" style="background:transparent;">
+ <img src="../assets/img/setly/framed/setly-macbook-10-crew-alpha.png" alt="Setly on MacBook — crew rolodex" loading="lazy" width="2000" height="1307">
  </figure>
- <figure>
- <img src="../assets/img/setly/12-project-budget.webp" alt="Setly project budget" loading="lazy">
- <figcaption>Budget — departmental tracking against plan</figcaption>
+ <figure class="frame-device frame-device--mac" style="background:transparent;">
+ <img src="../assets/img/setly/framed/setly-macbook-12-set-alpha.png" alt="Setly on MacBook — scene tracker" loading="lazy" width="2000" height="1307">
  </figure>
- <figure>
- <img src="../assets/img/setly/14-crew.webp" alt="Setly crew rolodex" loading="lazy">
- <figcaption>Crew — roles and contact rolodex</figcaption>
+ <figure class="frame-device frame-device--mac" style="background:transparent;">
+ <img src="../assets/img/setly/framed/setly-macbook-15-share-alpha.png" alt="Setly on MacBook — call sheet" loading="lazy" width="2000" height="1307">
  </figure>
- <figure>
- <img src="../assets/img/setly/15-set.webp" alt="Setly live scene tracker" loading="lazy">
- <figcaption>Set — live scene tracker for the shoot day</figcaption>
+<div class="screen-grid screen-grid--phones">
+<figure class="frame-device frame-device--phone" style="background:transparent;">
+ <img src="../assets/img/setly/framed/setly-iphone-06-home-alpha.png" alt="Setly on iPhone — Today on set" loading="lazy" width="870" height="1798">
  </figure>
- <figure>
- <img src="../assets/img/setly/16-report.webp" alt="Setly end-of-day report" loading="lazy">
- <figcaption>Report — end-of-day progress, shareable</figcaption>
+<figure class="frame-device frame-device--phone" style="background:transparent;">
+ <img src="../assets/img/setly/framed/setly-iphone-08-project-overview-alpha.png" alt="Setly on iPhone — project overview" loading="lazy" width="870" height="1798">
  </figure>
- <figure>
- <img src="../assets/img/setly/17-share.webp" alt="Setly shareable call sheet" loading="lazy">
- <figcaption>Share — call sheets handed to the crew's own channels</figcaption>
+<figure class="frame-device frame-device--phone" style="background:transparent;">
+ <img src="../assets/img/setly/framed/setly-iphone-07-projects-alpha.png" alt="Setly on iPhone — projects list" loading="lazy" width="870" height="1798">
  </figure>
- <figure>
- <img src="../assets/img/setly/18-join.webp" alt="Setly QR day-pass join screen" loading="lazy">
- <figcaption>Join — QR day pass for temporary crew</figcaption>
+<figure class="frame-device frame-device--phone" style="background:transparent;">
+ <img src="../assets/img/setly/framed/setly-iphone-12-set-alpha.png" alt="Setly on iPhone — live scene tracker" loading="lazy" width="870" height="1798">
  </figure>
- </div>
- </div>
- </div>
- </section>
+<figure class="frame-device frame-device--phone" style="background:transparent;">
+ <img src="../assets/img/setly/framed/setly-iphone-14-report-alpha.png" alt="Setly on iPhone — end-of-day report" loading="lazy" width="870" height="1798">
+ </figure>
+<figure class="frame-device frame-device--phone" style="background:transparent;">
+ <img src="../assets/img/setly/framed/setly-iphone-15-share-alpha.png" alt="Setly on iPhone — share call sheet" loading="lazy" width="870" height="1798">
+ </figure>
+<figure class="frame-device frame-device--phone" style="background:transparent;">
+ <img src="../assets/img/setly/framed/setly-iphone-16-join-alpha.png" alt="Setly on iPhone — QR day-pass join" loading="lazy" width="870" height="1798">
+ </figure>
+<figure class="frame-device frame-device--phone" style="background:transparent;">
+ <img src="../assets/img/setly/framed/setly-iphone-02-login-alpha.png" alt="Setly on iPhone — sign in" loading="lazy" width="870" height="1798">
+ </figure>
+</div>
+</div>
+</div>
+</div>
+</section>
 
 <section class="case-section wrap">
       <div class="grid">
-        <div class="case-section__label"><p class="eyebrow">07 — Reflection</p></div>
+        
         <div class="case-section__body" data-reveal>
-          <h3>What I took from it</h3>
+<h2 class="case-heading">What I took from it</h2>
           <p>Setly taught me that the hardest part of product work is not the interface — it is understanding the process well enough to know what to leave out. Every screen had to earn its place by making a real production task easier, and every decision had to survive a set: a phone in one hand, unreliable data, a crew that never asked for a new tool.</p>
           <p>Building it also showed me where design and engineering meet — offline sync, row-level security and access for day-pass crew are product decisions as much as technical ones. Good systems make complicated things easier, and the people using them should never have to think about the system itself.</p>
         </div>
@@ -188,9 +194,9 @@
 
     <section class="case-section wrap">
       <div class="grid">
-        <div class="case-section__label"><p class="eyebrow">08 — Next</p></div>
+        
         <div class="case-section__body" data-reveal>
-          <h3>Where it goes from here</h3>
+<h2 class="case-heading">Where it goes from here</h2>
           <p>Setly is in deployed beta as an independent project. <span>setly-two.vercel.app</span></p>
 <p>Next on the list: notifications — the piece that turns Setly from a record of the production into a live operating system for it.</p>
           <p style="margin-top: var(--s3);"><a class="link-arrow" href="../work.html">Back to all work <svg width="12" height="12" viewBox="0 0 12 12" fill="none" aria-hidden="true"><path d="M2 10L10 2M10 2H4M10 2V8" stroke="currentColor" stroke-width="1.2"/></svg></a></p>

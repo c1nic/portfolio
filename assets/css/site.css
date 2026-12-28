@@ -907,7 +907,13 @@ a {
   height: auto;
   border-radius: 4px;
   border: 1px solid var(--rule-soft);
-  background: var(--paper);
+  background: transparent;
+}
+.screen-grid .frame-device img {
+  border: 0 !important;
+  background: transparent !important;
+  box-shadow: none;
+  border-radius: 0;
 }
 
 .screen-grid figcaption {
@@ -1332,3 +1338,36 @@ a {
     justify-content: center;
   }
 }
+
+/* Framed device screenshots (Setly) */
+.screen-grid--frames { columns: unset; display: block; margin-top: var(--s4); }
+.screen-grid--frames .frame-device { margin: 0 0 var(--s4); }
+
+/* Case study section headings (replaced numbered eyebrows) */
+.case-heading {
+  font-family: var(--serif);
+  font-size: clamp(1.7rem, 2.6vw, 2.3rem);
+  font-weight: 400;
+  line-height: 1.12;
+  letter-spacing: -0.01em;
+  margin: 0 0 var(--s3);
+  padding-bottom: var(--s2);
+  border-bottom: 1px solid var(--rule);
+  color: var(--ink);
+}
+.case-cover--frame { background: transparent; border: 0; border-radius: 0; }
+.case-cover--frame img { display: block; width: 100%; height: auto; }
+
+.screen-grid--phones { columns: unset; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--s3); justify-items: center; }
+.frame-device { margin: 0; break-inside: avoid; }
+.frame-device img { display: block; width: auto; height: auto; margin-inline: auto; }
+.frame-device--phone img { width: 100%; max-width: 230px; }
+.frame-device--mac img { width: 100%; max-width: 760px; }
+.frame-device--mac figcaption { text-align: center; }
+.frame-device figcaption { text-align: center; }
+.frame-device--phone img { border-radius: 6px; }
+.frame-chip { display: inline-flex; align-items: center; gap: 8px; font-size: 0.8rem; line-height: 1.2; color: var(--ink-2); margin-top: 10px; }
+.frame-chip__device { font-family: var(--mono); font-size: 0.64rem; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); border: 1px solid var(--rule); border-radius: 999px; padding: 2px 7px; }
+@media (max-width: 760px) { .screen-grid--phones { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+
+.frame-device figcaption .frame-chip { display: none; }
