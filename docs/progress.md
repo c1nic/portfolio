@@ -18,3 +18,4 @@
 - 2026-12-28 Setly page: all 40 frames (20 iPhone + 20 MacBook) from the source screenshot folders added to the screen grid (357a634)
 - 2026-12-28 Setly page: screen grid trimmed to 12 iPhone + 12 MacBook frames (624d017)
 - 2026-12-28 Muster case study (text only) replaces the LMS page: work/muster.html + home/work cards updated; screenshots to be added later (3d52588)
+- 2026-12-28 Skip link fix: hidden off-screen until focused, shown top-left on :focus/:focus-visible (f4bb730)
