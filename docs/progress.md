@@ -12,3 +12,4 @@
 - 2026-12-13 Reverted all absolute URLs from cynic.studio (not owned) back to https://c1nic.github.io/portfolio; removed CNAME; domain-swap.mjs now defaults to the github.io base and takes any new domain as an argument.
 - 2026-12-13 Continued portfolio: pointed all absolute URLs at free subdomain c1nic.wwxx.uk (CNAME -> c1nic.github.io), added CNAME file; claiming domain in GitHub Pages.
 - 2026-12-13 Continued portfolio: added Claude (certified) + ChatGPT to Tools list on About; verified at 1440 (local serve on 3001 - port 3000 held by another Next.js app).
+- 2026-12-28 Refreshed Setly case study for deployed beta: offline-first, QR day passes, share-sheet outputs, RLS security, new screen grid (crew/set/share/join), live Vercel URL; updated home + work cards (364c47d).
