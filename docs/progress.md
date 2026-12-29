@@ -19,3 +19,4 @@
 - 2026-12-28 Setly page: screen grid trimmed to 12 iPhone + 12 MacBook frames (624d017)
 - 2026-12-28 Muster case study (text only) replaces the LMS page: work/muster.html + home/work cards updated; screenshots to be added later (3d52588)
 - 2026-12-28 Skip link fix: hidden off-screen until focused, shown top-left on :focus/:focus-visible (f4bb730)
+- 2026-12-29 Setly page: swapped device-frame exports for flat unframed screens (cover + 11-screen grid, no grey bezel) (0949338)
