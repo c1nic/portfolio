@@ -21,3 +21,4 @@
 - 2026-12-28 Skip link fix: hidden off-screen until focused, shown top-left on :focus/:focus-visible (f4bb730)
 - 2026-12-29 Setly page: swapped device-frame exports for flat unframed screens (cover + 11-screen grid, no grey bezel) (0949338)
 - 2026-12-29 Setly page: framed iPhone/MacBook screens restored with the grey shadow stripped (50b503b)
+- 2026-12-29 Muster page: 20 framed MacBook + iPhone screens added (transparent, captions = page titles) (eca4949)
