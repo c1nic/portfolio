@@ -22,3 +22,4 @@
 - 2026-12-29 Setly page: swapped device-frame exports for flat unframed screens (cover + 11-screen grid, no grey bezel) (0949338)
 - 2026-12-29 Setly page: framed iPhone/MacBook screens restored with the grey shadow stripped (50b503b)
 - 2026-12-29 Muster page: 20 framed MacBook + iPhone screens added (transparent, captions = page titles) (eca4949)
+- 2026-12-29 Case pages: Screens section no longer hidden by reveal observer on Muster and Setly (6880528)
